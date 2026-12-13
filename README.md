@@ -62,5 +62,5 @@ I would like to thank **Cognifyz Technologies** for providing me with this oppor
 
 ---
 
-**Author:** Nikhil Patil  
-**GitHub:** [nikhhiilll](https://github.com/nikhhiilll)
+**Author:** Nikhil Patil and Ishita Jaiswal
+**GitHub:** [nikhhiilll](https://github.com/nikhhiilll) , [ishitajaiswal24](https://github.com/ishitajaiswal24)
